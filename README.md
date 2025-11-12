@@ -29,12 +29,11 @@
     <div class="lista">
         <ul>
             <h3> MOMENTOS INESQUECÍVEIS </h3>
-            <li> Primeira vez falando inglês em público 😅 </li>
-            <li> Piquenique no parque com amigos 🌳 </li>
+            <li> Primeira vez falando inglês em público </li>
+            <li> primeiro evento com o  olégio 🌳 </li>
             <li> Apresentação cultural do Brasil 🇧🇷 </li>
-            <li> Aulas de matemática em inglês 📚 </li>
             <li> Ver o pôr do sol em Palmerston North 🌅 </li>
-            <li> Dar tchau e perceber o quanto cresci 💌 </li>
+            <li> Dar tchau no aeroporto  e perceber o quanto cresci 💌 </li>
         </ul>
     </div>
 
